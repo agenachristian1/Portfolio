@@ -1,0 +1,565 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Personal Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="shortcut icon" href="https://i.postimg.cc/9fqYVvxh/logo.png" type="image/x-icon">
+</head>
+<body>
+    <main>
+        <aside class="sidebar " data-sidebar>
+            <div class="sidebar-info">
+                <figure class="avatar-box">
+                    <img src="me.jpg" alt="avatar" width="80">
+                </figure>
+
+                <div class="info-content">
+                    <h1 class="name" title="Richard Hanrick">Christian Agena</h1>
+                    <p class="title">Web Developer</p>
+                </div>
+
+                <button class="info-more-btn" data-sidebar-btn>
+                    <span>Show Contacts</span>
+                    <ion-icon name="chevron-down"></ion-icon>
+                </button>
+            </div>
+
+            <div class="sidebar-info-more">
+                <div class="separator"></div>
+
+                <ul class="contacts-list">
+                    <li class="contact-item">
+                        <div class="icon-box">
+                            <ion-icon name="mail-outline"></ion-icon>
+                        </div>
+
+                        <div class="contact-info">
+                            <p class="contact-title">Email</p>
+
+                            <a href="mailto:christianagena1@gmail.com" class="contact-link">christianagena1@gmail.com</a>
+                        </div>
+                    </li>
+
+                    <li class="contact-item">
+                        <div class="icon-box">
+                            <ion-icon name="phone-portrait-outline"></ion-icon>
+                        </div>
+
+                        <div class="contact-info">
+                            <p class="contact-title">Phone</p>
+
+                            <a href="tel:09167965239" class="contact-link">+63 9167965239</a>
+                        </div>
+                    </li>
+
+                    <li class="contact-item">
+                        <div class="icon-box">
+                            <ion-icon name="calendar-outline"></ion-icon>
+                        </div>
+
+                        <div class="contact-info">
+                            <p class="contact-title">Birthday</p>
+
+                            <time datetime="1982-06-23">May 13, 2005</time>
+                        </div>
+                    </li>
+
+                    <li class="contact-item">
+                        <div class="icon-box">
+                            <ion-icon name="location-outline"></ion-icon>
+                        </div>
+
+                        <div class="contact-info">
+                            <p class="contact-title">Location</p>
+
+                            <address>Mabini, Batangas, Philippines</address>
+                        </div>
+                    </li>
+                </ul>
+
+                <div class="separator"></div>
+
+                <ul class="social-list">
+                    <li class="social-item"><a href="https://www.facebook.com/christian.agena.39" class="social-link"><ion-icon name="logo-facebook"></ion-icon></a></li>
+                    <li class="social-item"><a href="https://x.com/ChrisAgena13" class="social-link"><ion-icon name="logo-twitter"></ion-icon></a></li>
+                    <li class="social-item"><a href="https://www.instagram.com/kishcuit/" class="social-link"><ion-icon name="logo-instagram"></ion-icon></a></li>
+                    <li class="social-item"><a href="https://github.com/agenachristian1" class="social-link"><ion-icon name="logo-github"></ion-icon></a></li>
+                </ul>
+            </div>
+        </aside>
+
+        <div class="main-content">
+            <nav class="navbar">
+                <ul class="navbar-list">
+                    <li class="navbar-item"><button class="navbar-link active" data-nav-link>About</button></li>
+                    <li class="navbar-item"><button class="navbar-link" data-nav-link>Resume</button></li>
+                    <li class="navbar-item"><button class="navbar-link" data-nav-link>Projects</button></li>
+                    <li class="navbar-item"><button class="navbar-link" data-nav-link>Contact</button></li>
+                </ul>
+            </nav>
+
+            <article class="about active" data-page="about">
+                <header>
+                    <h2 class="h2 article-title">About me</h2>
+                </header>
+
+                <section class="about-text">
+                    <p>I am Christian A. Agena, a dedicated Bachelor of Science in Information Technology major in Business Analytics student from the Philippines. I have a strong interest in web development, UI/UX design, and system development, focusing on creating solutions that are both efficient and user-centered. I take pride in transforming ideas into functional, well-structured, and visually appealing digital products.</p>
+                    <p>My objective is to design and develop systems and websites that are highly functional, user-friendly, and aesthetically refined. I aim to apply creativity and technical skills to produce work that effectively communicates purpose and provides a seamless user experience. Through continuous learning and hands-on projects, I strive to enhance my expertise and contribute meaningfully to the field of information technology.</p>
+                </section>
+
+                <section class="service">
+                    <h3 class="h3 service-title">What I'm doing</h3>
+
+                    <ul class="service-list">
+                        <li class="service-item">
+                            <div class="service-icon-box">
+                                <img src="https://i.postimg.cc/4389jZkP/icon-design.png" alt="icon" width="40">
+                            </div>
+
+                            <div class="service-content-box">
+                                <h4 class="h4 service-item-title">Web Design</h4>
+                                <p class="service-item-text">Designing modern, responsive, and user-focused interfaces that promote accessibility and visual harmony.</p>
+                            </div>
+                        </li>
+
+                        <li class="service-item">
+                            <div class="service-icon-box">
+                                <img src="https://i.postimg.cc/ZqgqrqzG/icon-dev.png" alt="icon" width="40">
+                            </div>
+
+                            <div class="service-content-box">
+                                <h4 class="h4 service-item-title">Web development</h4>
+                                <p class="service-item-text">Developing dynamic and efficient websites that integrate both functionality and design excellence.</p>
+                            </div>
+                        </li>
+
+                        <li class="service-item">
+                            <div class="service-icon-box">
+                                <img src="https://i.postimg.cc/ZqgqrqzG/icon-dev.png" alt="icon" width="40">
+                            </div>
+
+                            <div class="service-content-box">
+                                <h4 class="h4 service-item-title">Software Projects</h4>
+                                <p class="service-item-text">Creating and improving system based applications, including ordering and management systems, to streamline business processes.</p>
+                            </div>
+                        </li>
+
+                        <li class="service-item">
+                            <div class="service-icon-box">
+                                <img src="https://i.postimg.cc/0NL8zHpx/icon-photo.png" alt="icon" width="40">
+                            </div>
+
+                            <div class="service-content-box">
+                                <h4 class="h4 service-item-title">Photography</h4>
+                                <p class="service-item-text">Capturing high-quality and creative photographs that reflect precision, balance, and artistic perspective.</p>
+                            </div>
+                        </li>
+                    </ul>
+                </section>
+
+                <section class="testimonials">
+                    <h3 class="h3 testimonials-title">Tech Stack</h3>
+
+                    <ul class="testimonials-list has-scrollbar">
+                        <li class="testimonials-item">
+                            <div class="content-card" data-testimonials-item>
+                                <figure class="testimonials-avatar-box">
+                                    <img src="tailwind-css.png" alt="avatar" data-testimonials-avatar width="60">
+                                </figure>
+
+                                <h4 class="h4 testimonials-item-title" data-testimonials-title>Tailwind Css</h4>
+
+                                <div class="testimonials-text" data-testimonials-text>
+                                    <p>Tailwind CSS is a utility-first CSS framework used for building modern, responsive, and customizable web designs. Instead of writing traditional CSS from scratch, Tailwind provides a wide range of predefined utility classes that allow developers to style elements directly in the HTML file.</p>
+                                </div>
+                            </div>
+                        </li>
+
+                        <li class="testimonials-item">
+                            <div class="content-card" data-testimonials-item>
+                                <figure class="testimonials-avatar-box">
+                                    <img src="C++.png" alt="avatar" data-testimonials-avatar width="60">
+                                </figure>
+
+                                <h4 class="h4 testimonials-item-title" data-testimonials-title>C++</h4>
+
+                                <div class="testimonials-text" data-testimonials-text>
+                                    <p>C++ is a high-performance, general-purpose programming language that supports both procedural and object-oriented programming. It is widely used for developing system software, applications, and performance-critical programs such as games, operating systems, and real-time simulations.</p>
+                                </div>
+                            </div>
+                        </li>
+
+                        <li class="testimonials-item">
+                            <div class="content-card" data-testimonials-item>
+                                <figure class="testimonials-avatar-box">
+                                    <img src="java.png" alt="avatar" data-testimonials-avatar width="60">
+                                </figure>
+
+                                <h4 class="h4 testimonials-item-title" data-testimonials-title>Java</h4>
+
+                                <div class="testimonials-text" data-testimonials-text>
+                                    <p>Java is widely used in web applications, mobile development (especially Android), enterprise systems, and database-driven software. It emphasizes code reusability, stability, and scalability, making it one of the most popular and trusted programming languages in the industry.</p>
+                                </div>
+                            </div>
+                        </li>
+
+                        <li class="testimonials-item">
+                            <div class="content-card" data-testimonials-item>
+                                <figure class="testimonials-avatar-box">
+                                    <img src="python.png" alt="avatar" data-testimonials-avatar width="60">
+                                </figure>
+
+                                <h4 class="h4 testimonials-item-title" data-testimonials-title>Python</h4>
+
+                                <div class="testimonials-text" data-testimonials-text>
+                                    <p>Python is widely used in web development, data analysis, artificial intelligence, machine learning, automation, and system scripting. Its extensive library support and clean syntax make it an excellent choice for both beginners and professionals seeking to develop efficient and maintainable programs.</p>
+                                </div>
+                            </div>
+                        </li>
+                    </ul>
+                </section>
+
+                <div class="modal-container " data-modal-container>
+                    <div class="overlay " data-overlay></div>
+
+                    <section class="testimonials-modal">
+                        <button class="modal-close-btn" data-modal-close-btn><ion-icon name="close-outline"></ion-icon></button>
+
+                        <div class="modal-img-wrapper">
+                            <figure class="modal-avatar-box">
+                                <img src="https://i.postimg.cc/zGDHfn3G/avatar-1.png" alt="Daniel Lewis" width="80" data-modal-img>
+                            </figure>
+
+                            <img src="https://i.postimg.cc/mZ00RwX7/icon-quote.png" alt="quote icon">
+                        </div>
+
+                        <div class="modal-content">
+                            <h4 class="h3 modal-title" data-modal-title>Tailwind CSS</h4>
+                            <time datetime="2023-06-14"></time>
+
+                            <div class="modal-text" data-modal-text>
+                                <p>Tailwind CSS is a utility-first CSS framework used for building modern, responsive, and customizable web designs. Instead of writing traditional CSS from scratch, Tailwind provides a wide range of predefined utility classes that allow developers to style elements directly in the HTML file.</p>
+                            </div>
+                        </div>
+                    </section>
+                </div>
+
+                <section class="clients">
+                    <h3 class="h3 clients-title">Projects</h3>
+
+                    <ul class="clients-list has-scrollbar">
+                        <li class="clients-item">
+                            <a href="#"><img src="website.png" alt="logo"></a>
+                        </li>
+
+                        <li class="clients-item">
+                            <a href="#"><img src="stepup.png" alt="logo"></a>
+                        </li>
+
+                        <li class="clients-item">
+                            <a href="#"><img src="shoestore.png" alt="logo"></a>
+                        </li>
+
+                        <li class="clients-item">
+                            <a href="#"><img src="fruitgame.png" alt="logo"></a>
+                        </li>
+
+                        <li class="clients-item">
+                            <a href="#"><img src="calculator.png" alt="logo"></a>
+                        </li>
+
+                        <li class="clients-item">
+                            <a href="#"><img src="grademngmt.png" alt="logo"></a>
+                        </li>
+                    </ul>
+                </section>
+
+            </article>
+            
+            <article class="resume " data-page="resume">
+                <header>
+                    <h2 class="h2 article-title">Resume</h2>
+                </header>
+
+                <section class="timeline">
+                    <div class="title-wrapper">
+                        <div class="icon-box"><ion-icon name="book-outline"></ion-icon></div>
+
+                        <h3 class="h3">Education</h3>
+                    </div>
+
+                    <ol class="timeline-list">
+                        <li class="timeline-item">
+                            <h4 class="h4 timeline-item-title">Malimatoc I Elementary School</h4>
+                            <span>2016 - 2017</span>
+                            <p class="timeline-text">I completed my elementary education at Malimatoc I Elementary School, where I built a strong foundation in academics and developed values such as discipline, curiosity, and responsibility that continue to guide me in my studies today.</p>
+                        </li>
+
+                        <li class="timeline-item">
+                            <h4 class="h4 timeline-item-title">Apolinario Mabini National High-School</h4>
+                            <span>2020 - 2021</span>
+                            <p class="timeline-text">During my junior high school years at Apolinario Mabini National High School, I strengthened my academic performance and learned the importance of teamwork, perseverance, and continuous learning. This stage inspired my interest in technology and innovation.</p>
+                        </li>
+
+                        <li class="timeline-item">
+                            <h4 class="h4 timeline-item-title">Anselmo A. Sandoval Memorial National High School</h4>
+                            <span>2022-2023</span>
+                            <p class="timeline-text"> In senior high school at Anselmo A. Sandoval Memorial National High School, I pursued the Information and Communications Technology (ICT) strand. There, I gained essential knowledge in programming, web design, and system development, which strengthened my passion for the IT field.</p>
+                        </li>
+
+                        <li class="timeline-item">
+                            <h4 class="h4 timeline-item-title">Batangas State University - Mabini Campus</h4>
+                            <span>2023-present</span>
+                            <p class="timeline-text"> I am currently pursuing a Bachelor of Science in Information Technology major in Business Analytics at Batangas State University - Mabini Campus. My studies focus on web development, database management, programming, and business data analysis—preparing me to become a skilled and innovative IT professional.</p>
+                        </li>
+                    </ol>
+                </section>
+
+                <section class="timeline">
+                    <div class="title-wrapper">
+                        <div class="icon-box"><ion-icon name="book-outline"></ion-icon></div>
+
+                        <h3 class="h3">Experience</h3>
+                    </div>
+
+                    <ol class="timeline-list">
+                        <li class="timeline-item">
+                            <h4 class="h4 timeline-item-title">Batstate-u</h4>
+                            <span>2023 - Present</span>
+                            <p class="timeline-text">Deans Lister</p>
+                        </li>
+
+                        <li class="timeline-item">
+                            <h4 class="h4 timeline-item-title">SHS Graduate</h4>
+                            <span>2022-2023</span>
+                            <p class="timeline-text">With Honors</p>
+                        </li>
+
+                        <li class="timeline-item">
+                            <h4 class="h4 timeline-item-title">HS Graduate</h4>
+                            <span>2020-2021</span>
+                            <p class="timeline-text">Achievers</p>
+                        </li>
+                    </ol>
+                </section>
+
+                <section class="skill">
+                    <h3 class="h3 skills-title">My Skills</h3>
+
+                    <ul class="skills-list content-card">
+                        <li class="skills-item">
+                            <div class="title-wrapper">
+                                <h5 class="h5">Web Design</h5>
+                                <data value="80">80%</data>
+                            </div>
+
+                            <div class="skills-progress-bg">
+                                <div class="skills-progress-fill" style="width: 80%;"></div>
+                            </div>
+                        </li>
+
+                        <li class="skills-item">
+                            <div class="title-wrapper">
+                                <h5 class="h5">Web Development</h5>
+                                <data value="90">90%</data>
+                            </div>
+
+                            <div class="skills-progress-bg">
+                                <div class="skills-progress-fill" style="width: 90%;"></div>
+                            </div>
+                        </li>
+
+                        <li class="skills-item">
+                            <div class="title-wrapper">
+                                <h5 class="h5">Database Management</h5>
+                                <data value="50">50%</data>
+                            </div>
+
+                            <div class="skills-progress-bg">
+                                <div class="skills-progress-fill" style="width: 50%;"></div>
+                            </div>
+                        </li>
+
+                        <li class="skills-item">
+                            <div class="title-wrapper">
+                                <h5 class="h5">UI/UX Design</h5>
+                                <data value="75">75%</data>
+                            </div>
+
+                            <div class="skills-progress-bg">
+                                <div class="skills-progress-fill" style="width: 75%;"></div>
+                            </div>
+                        </li>
+                    </ul>
+                </section>
+            </article>
+
+            <article class="projects " data-page="projects">
+                <header>
+                    <h2 class="h2 article-title">Projects</h2>
+                </header>
+
+                <section class="projects">
+                    <ul class="filter-list">
+                        <li class="filter-item"><button class="active" data-filter-btn>All</button></li>
+                        <li class="filter-item"><button data-filter-btn>Website</button></li>
+                        <li class="filter-item"><button data-filter-btn>Web Applications</button></li>
+                        <li class="filter-item"><button data-filter-btn>E-Commerce</button></li>
+                        <li class="filter-item"><button data-filter-btn>Analytics</button></li>
+                    </ul>
+
+                    <div class="filter-select-box">
+                        <button class="filter-select " data-select>
+                            <div class="select-value" data-select-value>Select Category</div>
+
+                            <div class="select-icon">
+                                <ion-icon name="chevron-down"></ion-icon>
+                            </div>
+                        </button>
+
+                        <ul class="select-list">
+                            <li class="select-item"><button data-select-item>All</button></li>
+                            <li class="select-item"><button data-select-item>Website</button></li>
+                            <li class="select-item"><button data-select-item>Web Applications</button></li>
+                            <li class="select-item"><button data-select-item>E-Commerce</button></li>
+                            <li class="select-item"><button data-select-item>Analytics</button></li>
+                        </ul>
+                    </div>
+
+                    <ul class="project-list">
+                        <li class="project-item active" data-filter-item data-category="web applications">
+                            <a href="https://calculator-delta-neon-90.vercel.app/">
+                                <figure class="project-img">
+                                    <div class="project-item-icon-box">
+                                        <ion-icon name="eye-outline"></ion-icon>
+                                    </div>
+
+                                    <img src="calculator.png" alt="calculator" loading="lazy">
+                                </figure>
+
+                                <h3 class="project-title">Calculator</h3>
+                                <p class="project-category">Web Applications</p>
+                            </a>
+                        </li>
+
+                        <li class="project-item active" data-filter-item data-category="analytics">
+                            <a href="https://lookerstudio.google.com/u/0/reporting/bffc2a3b-23eb-43e6-947b-bd8023b2ca14/page/p_gvhfvhj8xd">
+                                <figure class="project-img">
+                                    <div class="project-item-icon-box">
+                                        <ion-icon name="eye-outline"></ion-icon>
+                                    </div>
+
+                                    <img src="Analytics.png" alt="nutri blends" loading="lazy">
+                                </figure>
+
+                                <h3 class="project-title">Nutri Blends</h3>
+                                <p class="project-category">Analytics</p>
+                            </a>
+                        </li>
+
+                        <li class="project-item active" data-filter-item data-category="website">
+                            <a href="https://mabini-website.vercel.app/">
+                                <figure class="project-img">
+                                    <div class="project-item-icon-box">
+                                        <ion-icon name="eye-outline"></ion-icon>
+                                    </div>
+
+                                    <img src="webdesign.png" alt="fundo" loading="lazy">
+                                </figure>
+
+                                <h3 class="project-title">Mabini Tourism</h3>
+                                <p class="project-category">Website</p>
+                            </a>
+                        </li>
+
+                        <li class="project-item active" data-filter-item data-category="web applications">
+                            <a href="https://fruit-game-beta.vercel.app/">
+                                <figure class="project-img">
+                                    <div class="project-item-icon-box">
+                                        <ion-icon name="eye-outline"></ion-icon>
+                                    </div>
+
+                                    <img src="fruit.png" alt="fruit game" loading="lazy">
+                                </figure>
+
+                                <h3 class="project-title">Fruit Game</h3>
+                                <p class="project-category">Web Applications</p>
+                            </a>
+                        </li>
+
+                        <li class="project-item active" data-filter-item data-category="e-commerce">
+                            <a href="https://ofos0.vercel.app/">
+                                <figure class="project-img">
+                                    <div class="project-item-icon-box">
+                                        <ion-icon name="eye-outline"></ion-icon>
+                                    </div>
+
+                                    <img src="ofos.png" alt="ofos" loading="lazy">
+                                </figure>
+
+                                <h3 class="project-title">Pizzalicious</h3>
+                                <p class="project-category">E-Commerce</p>
+                            </a>
+                        </li>
+
+                        <li class="project-item active" data-filter-item data-category="e-commerce">
+                            <a href="https://e-commerce-ten-eta-62.vercel.app/">
+                                <figure class="project-img">
+                                    <div class="project-item-icon-box">
+                                        <ion-icon name="eye-outline"></ion-icon>
+                                    </div>
+
+                                    <img src="Pizzalicious.png" alt="Pizzalicious" loading="lazy">
+                                </figure>
+
+                                <h3 class="project-title">Pizzalicious</h3>
+                                <p class="project-category">E-Commerce</p>
+                            </a>
+                        </li>
+
+                    </ul>
+                </section>
+            </article>
+
+            <article class="contact " data-page="contact">
+                <header>
+                    <h2 class="h2 article-title">Contact</h2>
+                </header>
+
+                <section class="mapbox" data-mapbox>
+                    <figure>
+                        <iframe title="Map of Malimatoc 2, Mabini, Batangas, Philippines" src="https://www.google.com/maps?q=Malimatoc+2,+Mabini,+Batangas,+Philippines&output=embed" width="400" height="300" loading="lazy"></iframe>
+                    </figure>
+                </section>
+
+                <section class="contact-form">
+                    <h3 class="h3 form-title">Contact Form</h3>
+
+                    <form action="https://formspree.io/f/mdkwwzlq" method="POST" class="form">
+  <div class="input-wrapper">
+    <input type="text" name="fullname" class="form-input" placeholder="Full name" required>
+    <input type="email" name="email" class="form-input" placeholder="Email Address" required>
+  </div>
+
+  <textarea name="message" class="form-input" placeholder="Your Message" required></textarea>
+
+  <button class="form-btn" type="submit">
+    <ion-icon name="paper-plane"></ion-icon>
+    <span>Send Message</span>
+  </button>
+</form>
+
+                </section>
+            </article>
+        </div>
+    </main>
+
+    <script src="main.js"></script>
+
+    <script type="module" src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.esm.js"></script>
+    <script nomodule src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.js"></script>
+</body>
+</html>
